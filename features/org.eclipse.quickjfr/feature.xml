@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.eclipse.quickjfr.feature"
+      label="Quick JFR for Eclipse"
+      version="0.1.0.qualifier"
+      provider-name="RoiSoleil">
+
+   <description url="https://github.com/RoiSoleil/quick-jfr-for-eclipse">
+      A toolbar button that records the running Eclipse with Java Flight Recorder (profile settings) and saves the recording to a file, to analyze a slowdown later.
+   </description>
+
+   <license url="https://www.eclipse.org/legal/epl-v20.html">
+      Eclipse Public License, v2.0.
+   </license>
+
+   <plugin
+         id="org.eclipse.quickjfr"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+</feature>
