@@ -1,7 +1,9 @@
+import java.awt.BasicStroke;
 import java.awt.Color;
 import java.awt.Graphics2D;
 import java.awt.RenderingHints;
 import java.awt.geom.Ellipse2D;
+import java.awt.geom.Line2D;
 import java.awt.geom.RoundRectangle2D;
 import java.awt.image.BufferedImage;
 import java.io.File;
@@ -15,6 +17,19 @@ public class MakeIcon {
 		g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
 		g.setRenderingHint(RenderingHints.KEY_STROKE_CONTROL, RenderingHints.VALUE_STROKE_PURE);
 		g.scale(size / 16.0, size / 16.0);
+		if (args[0].equals("blackbox")) {
+			g.setPaint(new Color(0x1f2937));
+			g.fill(new Ellipse2D.Double(1, 1, 14, 14));
+			g.setPaint(new Color(0xf59e0b));
+			g.fill(new Ellipse2D.Double(2, 2, 12, 12));
+			g.setPaint(new Color(0x1f2937));
+			g.setStroke(new BasicStroke(1.6f, BasicStroke.CAP_ROUND, BasicStroke.JOIN_ROUND));
+			g.draw(new Line2D.Double(8, 8, 8, 4.2));
+			g.draw(new Line2D.Double(8, 8, 10.8, 9.6));
+			g.dispose();
+			ImageIO.write(image, "png", new File(args[2]));
+			return;
+		}
 		g.setPaint(new Color(0x7f1d1d));
 		g.fill(new Ellipse2D.Double(1, 1, 14, 14));
 		g.setPaint(new Color(0xef4444));

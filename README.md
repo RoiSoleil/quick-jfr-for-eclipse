@@ -19,6 +19,16 @@ again to stop the recording: a dialog asks where to save the `.jfr` file, which 
   really exits, and keeps running if the exit is cancelled.
 - A failed save (full disk, read-only folder...) asks for another file instead of losing the recording.
 
+## Black box
+
+Most of the time, you think of recording a slowdown once it is over. So Quick JFR also keeps a **black box**: a
+JFR recording of the last 5 minutes of Eclipse, running in the background from the start of Eclipse with the
+`default` settings of the JDK, the ones made for production (about 1% overhead). Its own button, the clock, saves
+those last minutes to a `.jfr` file at any time, and the black box keeps recording.
+
+*Window > Preferences > Quick JFR* turns the black box off or changes how many minutes it keeps (1 to 60). It is
+written to the disk repository of JFR (in `java.io.tmpdir`) and keeps at most 256 MB.
+
 # Update Site
 
 You can find the latest build of Quick JFR for Eclipse here:

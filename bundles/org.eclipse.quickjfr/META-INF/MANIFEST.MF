@@ -6,6 +6,7 @@ Bundle-Version: 0.1.0.qualifier
 Bundle-Vendor: RoiSoleil
 Bundle-RequiredExecutionEnvironment: JavaSE-21
 Bundle-ActivationPolicy: lazy
+Bundle-Activator: org.eclipse.quickjfr.BlackBoxStartup
 Automatic-Module-Name: org.eclipse.quickjfr
 Import-Package: jdk.jfr
 Require-Bundle: org.eclipse.ui;bundle-version="3.200.0",
